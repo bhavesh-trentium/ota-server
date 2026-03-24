@@ -1,0 +1,23 @@
+{
+  "name": "ota-server",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/bhavesh-trentium/ota-server#readme",
+  "bugs": {
+    "url": "https://github.com/bhavesh-trentium/ota-server/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/bhavesh-trentium/ota-server.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
